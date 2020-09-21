@@ -54,9 +54,9 @@ If you are using the Raspberry Pi Imager, you can use this section regardless of
 1. Open the Raspberry Pi Imager
 1. Select the [desired image](https://www.raspberrypi.org/downloads/raspberry-pi-os/). We recommend the Raspberry PI OS Lite to use with headless environments, tough for a quick trial the Raspberry PI OS Full might be easier.
 1. Select the boot drive that we just mounted in the SD Card option and click **WRITE**.
-*
 
-## Important Links
+
+# Important Links
 [Raspberry Pi Tutorial](https://www.raspberrypi.org/documentation/hardware/computemodule/cm-emmc-flashing.md)  
 [OSX Steps](https://www.jeffgeerling.com/blog/2020/flashing-raspberry-pi-compute-module-on-macos-usbboot)  
 [OSX Steps Option 2](http://www.uugear.com/portfolio/flashing-the-raspberry-pi-compute-module-emmc-under-mac-os/)  
