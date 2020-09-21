@@ -1,0 +1,25 @@
+{
+  "menu": {
+    "item": "{{#levelRepeat}}  {{/levelRepeat}}* [{{{title}}}]({{{link}}})\n",
+    "category": "{{#levelRepeat}}  {{/levelRepeat}}* {{#link}}[{{{title}}}]({{{link}}}){{/link}}{{^link}}{{{title}}}{{/link}}\n{{{subitems}}}",
+    "category-1": "{{{subitems}}}\n"
+  },
+  "rules": {
+    "exclude": [],
+    "order": [
+      "Home.md",
+      "Industrial-IoT-Gateway.md",
+      "Industrial-IoT-Gateway:-First-Use.md",
+      "Industrial-IoT-Gateway:-Flashing-The-Raspberry-OS.md",
+      "Industrial-IoT-Gateway:-AWS.md",
+      "Industrial-IoT-Gateway:-AWS-GreenGrass.md",
+      "Industrial-IoT-Gateway:-AWS-GreenGrass:-Start-On-Boot.md",
+      "Industrial-IoT-Gateway:-AWS:-Grafana.md"
+    ]
+  },
+  "separator": ":-",
+  "linkTemplate": "./%s",
+  "menuFile": "_Sidebar.md",
+  "multilang": false,
+  "menuOnly": true
+}
