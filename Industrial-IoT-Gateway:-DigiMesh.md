@@ -5,7 +5,7 @@
   - [[Optional] Update and Upgrade the Raspberry](#Optional-Update-and-Upgrade-the-Raspberry)
   - [Install Python3 pip](#Install-Python3-pip)
   - [Install digi-xbee python](#Install-digi-xbee-python)
-- [Using primary UART or secondary UART](#Using primary UART or secondary UART)
+- [Using primary UART or secondary UART](#Using-primary-UART-or-secondary-UART)
   - [Disable the Serial input/output Interface](#Disable-the-Serial-inputoutput-Interface)
   - [Check the changes above](#Check-the-changes-above)
 - [Through USB](#Through-USB)
