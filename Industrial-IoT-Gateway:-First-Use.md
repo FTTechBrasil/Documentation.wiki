@@ -1,3 +1,11 @@
+# Table of Contents
+- [Introduction](#Introduction)
+- [Boot Mode](#Boot-Mode)
+- [Find the board`s IP address](#Find-the-boards-IP-address)
+  - [Angry IP Scanner](#Angry-IP-Scanner)
+  - [Command Line](#Command-Line)
+- [SSH Connection](#SSH-Connection)
+
 # Introduction
 By headless we mean that you won't need a monitor to use as it's head. Neither keyboard and mouse. By following the instructions below, you can create a headless Raspberry Pi that's ready for remote access before you boot it up for the very first time.
 
@@ -10,16 +18,16 @@ You will need:
 # Boot Mode
 You need to set the board into boot mode to read the pi compute module, like we [instructed here](https://github.com/FTTechBrasil/Documentation/wiki/Industrial-IoT-Gateway:-Flashing-The-Raspberry-OS#Windows-RPi-Boot).
 
-After connecting with your board, create a file named "ssh", without the any extension format or content.
+After connecting with your board, create a file named "ssh", without any extension's format or content.
 
 ![](https://hackernoon.com/hn-images/0*z9-QmlW-rVcKeWCq.png)
 
 Now, remove your USB and power off the board.
 
 # Find the board`s IP address
-We are going to go trough two option on how to find it.
+We are going to go through two options on how to find it.
 
-## Program - [Angry IP Scanner](https://angryip.org/download)
+## [Angry IP Scanner](https://angryip.org/download)
 Although we prefer to use this program, use it at your own risk. Angry IP Scanner pings each IP address to check if it’s alive, then optionally it is resolving its hostname, determines the MAC address, scans ports, etc.
 
 After those steps, just press Start and it will show you all the devices. Then you can easily find the Gateway board named Raspberry.
@@ -33,7 +41,7 @@ To find the correct device, we are going to scan all things connected to the loc
 ❗ If you can't find your board when using the CL, try the Angry IP Scanner.
 
 # SSH Connection
-Basically that is all that is to do. Just connect to your device with the program that you wants. If you want some recommendation, we do use [Visual Studio Code](https://code.visualstudio.com/).
+Basically that is all that is to do. Just connect to your device with the program that you want. If you want some recommendations, we do use [Visual Studio Code](https://code.visualstudio.com/).
 
 1. Go to the extensions option, look for "SSH" and install the one made by Microsoft. 
 1. Press F1, type SSH and chose the option "Add new SSH Host".
@@ -41,5 +49,5 @@ Basically that is all that is to do. Just connect to your device with the progra
 1. Press F1, type SSH and chose the option "Connect to Host".
     1. Type your password. If not changed before, the password is `raspberry`.
 
-Now you are connect to your raspberry, you can run programs, update it, change configuration, navigate through files, etc.
+Now that you are connected to your raspberry, you can run programs, update it, change the configuration, navigate through files, etc.
 
