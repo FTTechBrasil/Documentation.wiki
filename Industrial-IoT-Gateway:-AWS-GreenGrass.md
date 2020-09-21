@@ -8,7 +8,7 @@
   - [Configuring the AWS CLI](#Configuring-the-AWS-CLI)
   - [Creating Temporary Security Credentials](#Creating-Temporary-Security-Credentials)
 - [Installing GreenGrass](#Installing-GreenGrass)
-- [Known errors when installing](#Known-errors-when-installing)
+- [Known errors when installing](##%EF%B8%8F-known-errors-when-installing)
 
 # Introduction
 
