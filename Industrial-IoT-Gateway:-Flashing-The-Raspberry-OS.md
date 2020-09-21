@@ -5,7 +5,7 @@ Ensure that the **boot jumper** is set to **USB** instead of PI. You can find th
 ## Install the necessary drivers and programs
 Download and run the RPi Boot program to install the necessary drivers along with the program to allow boot mode on the board.
 
-[RPi Boot](https://github.com/raspberrypi/usbboot/raw/master/win32/rpiboot_setup.exe)
+[RPi Boot](https://github.com/raspberrypi/usbboot/raw/master/win32/rpiboot_setup.exe)  
 [Raspberry Pi Imager for Windows](https://www.raspberrypi.org/downloads/)  
 
 ## Connect the Pi Board with the Pi Computer Module on it with the USB.
