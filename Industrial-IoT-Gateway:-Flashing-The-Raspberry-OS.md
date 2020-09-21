@@ -47,22 +47,14 @@ Second stage boot server done
 ```
 4. Download the [Raspberry Pi Imager for OSX](https://www.raspberrypi.org/downloads/) from the official website.
 
+# Writing to the eMMC
 
-***
+If you are using the Raspberry Pi Imager, you can use this section regardless of your OS (Windows, OSX, Linux).
 
-
-5. Check the disk number corresponding to the raspberry with `diskutil list`, should be an 'external, physical' ~8/16/32 GB device, like /dev/disk3.
-```bash
-/dev/disk3 (external, physical):
-   #:                       TYPE NAME                    SIZE       IDENTIFIER
-   0:     FDisk_partition_scheme                        *7.8 GB     disk3
-   1:             Windows_FAT_32 boot                    268.4 MB   disk3s1
-   2:                      Linux                         7.5 GB     disk3s2
-```
-
-6. Unmount the unit. `diskutil unmountDisk /dev/disk3`.
-
-7. Write the OS image to the card `sudo dd if=2020-08-20-raspios-buster-armhf-lite.img of=/dev/3disk3 bs=4m`. It will take a while to complete, so just wait. If you want to monitor the progress of the copy, use the `pv` command, like `pv 2020-08-20-raspios-buster-armhf-lite.img | sudo dd bs=4m of=/dev/3disk3`.
+1. Open the Raspberry Pi Imager
+1. Select the [desired image](https://www.raspberrypi.org/downloads/raspberry-pi-os/). We recommend the Raspberry PI OS Lite to use with headless environments, tough for a quick trial the Raspberry PI OS Full might be easier.
+1. Select the boot drive that we just mounted in the SD Card option and click **WRITE**.
+*
 
 ## Important Links
 [Raspberry Pi Tutorial](https://www.raspberrypi.org/documentation/hardware/computemodule/cm-emmc-flashing.md)  
