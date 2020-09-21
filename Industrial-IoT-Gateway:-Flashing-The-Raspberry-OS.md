@@ -1,3 +1,11 @@
+# Table of Contents
+- [Setting up the Gateway](#Setting-up-the-Gateway)
+- [[Windows] RPi Boot](#Windows-RPi-Boot)
+- [[OSX] RPi Boot](#[OSX]-RPi-Boot)
+- [Writing to the eMMC](#Writing-to-the-eMMC)
+- [Useful Links](#Useful-Links)
+
+
 # Setting up the Gateway
 Ensure that the **boot jumper** is set to **USB** instead of PI. You can find the boot jumper between the Power Input, HDMI, and USB.
 
@@ -56,8 +64,7 @@ If you are using the Raspberry Pi Imager, you can use this section regardless of
 1. Select the boot drive that we just mounted in the SD Card option and click **WRITE**.
 
 
-# Important Links
+# Useful Links
 [Raspberry Pi Tutorial](https://www.raspberrypi.org/documentation/hardware/computemodule/cm-emmc-flashing.md)  
-[OSX Steps](https://www.jeffgeerling.com/blog/2020/flashing-raspberry-pi-compute-module-on-macos-usbboot)  
-[OSX Steps Option 2](http://www.uugear.com/portfolio/flashing-the-raspberry-pi-compute-module-emmc-under-mac-os/)  
+[OSX Steps](https://www.jeffgeerling.com/blog/2020/flashing-raspberry-pi-compute-module-on-macos-usbboot)
 [USB boot Library](https://github.com/raspberrypi/usbboot)  
