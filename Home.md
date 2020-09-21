@@ -6,10 +6,10 @@ Welcome to the FTTech wiki!
 
 **Table of Contents**
   * [Home](./Home)
-  * [RaspberryPi](./RaspberryPi)
-    * [First Use](./RaspberryPi%3A-First-Use)
-    * [Flashing The Compute Module](./RaspberryPi%3A-Flashing-The-Compute-Module)
-  * [AWS](./AWS)
-    * [GreenGrass Setup](./AWS%3A-GreenGrass-Setup)
-    * GreenGrass
-      * [Start On Boot](./AWS%3A-GreenGrass%3A-Start-On-Boot)
+  * [Industrial IoT Gateway](./Industrial-IoT-Gateway)
+    * [First Use](./Industrial-IoT-Gateway%3A-First-Use)
+    * [Flashing The Raspberry OS](./Industrial-IoT-Gateway%3A-Flashing-The-Raspberry-OS)
+    * [AWS](./Industrial-IoT-Gateway%3A-AWS)
+      * [Greengrass](./Industrial-IoT-Gateway%3A-AWS%3A-Greengrass)
+        * [Start On Boot](./Industrial-IoT-Gateway%3A-AWS%3A-Greengrass%3A-Start-On-Boot)
+      * [Grafana](./Industrial-IoT-Gateway%3A-AWS%3A-Grafana)
