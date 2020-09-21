@@ -12,7 +12,7 @@
 - [Running a Simple Program](#Running-a-Simple-Program)
 - [Useful Commands](#Useful-Commands)
 - [Useful Links](#Useful-Links)
-- [:warning: Known Issues](#Known-Issues)
+- [:warning: Known Issues](#warning-known-issues)
 
 # Introduction
 Here we will see some basics on how to get started with DigiMesh with our **Industrial IoT Gateway**, but you can use any XBee devices and protocols supported by the [XBee Python Library](https://xbplib.readthedocs.io/en/latest/index.html).
