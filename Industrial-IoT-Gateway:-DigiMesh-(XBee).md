@@ -106,10 +106,12 @@ Therefore, you need to download the code mentioned above and, before running it,
 Change the variable `PORT` to what you need. In my case: `PORT = "/dev/ttyAMA0"`.
 Also change yout `BAUD_RATE` according to your XBee. If you don't know what it is, check using XCTU. My case: `BAUD_RATE = 115200`.
 
-Now you should be able run the code and have good results.
+Now you should be able run the code and see it on your XCTU or other XBee devices. 
 ```
 $ python3 SendBroadcastDataSample.py
 ```
+
+**Remember** to check if both your XBee are set to the same network.
 
 # Useful Commands
 Some commands that might be useful:
