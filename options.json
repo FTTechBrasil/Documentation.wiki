@@ -12,8 +12,8 @@
       "Industrial-IoT-Gateway:-First-Use.md",
       "Industrial-IoT-Gateway:-Flashing-The-Raspberry-OS.md",
       "Industrial-IoT-Gateway:-AWS.md",
-      "Industrial-IoT-Gateway:-AWS-GreenGrass.md",
-      "Industrial-IoT-Gateway:-AWS-GreenGrass:-Start-On-Boot.md",
+      "Industrial-IoT-Gateway:-AWS:-Greengrass.md",
+      "Industrial-IoT-Gateway:-AWS:-Greengrass:-Start-On-Boot.md",
       "Industrial-IoT-Gateway:-AWS:-Grafana.md"
     ]
   },
