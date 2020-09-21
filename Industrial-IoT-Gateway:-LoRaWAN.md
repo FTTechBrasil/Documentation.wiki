@@ -17,6 +17,6 @@ If you want to configure one concentrator that isn't in the list below, you will
 ## n-Fuse LRWCCx-MPCIE
 <img src="https://www.n-fuse.co/assets/products/lrwccx/lrwccx-mpcie_w_shield_w_label_500.png" width="300"/>
 
-## RAK2247 - FUTURE
+## [FUTURE] RAK2247
 <img src="https://cdn.shopify.com/s/files/1/0177/8784/6756/products/rak2247-2_757x.progressive.png?v=1577337163" width="300"/>
 
