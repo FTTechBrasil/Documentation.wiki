@@ -47,7 +47,7 @@ To test if our gateway is working we used an [Arduino DUE](https://store.arduino
 
 5. [Register a new device](https://www.thethingsnetwork.org/docs/devices/registration.html). Here, let the default Over The Air Activation, and use the RN2903 EUI when registering. If you don't know your Device EUI and don't have any easy way to send an AT Commands to it, you can upload a TTNs library example and just replace the defined freqPlan, then it will print your Device EUI.
 
-<img src="/images/lorawan/rn2903_deviceeui.png" height="200"/>
+[[/images/lorawan/rn2903_deviceeui.png | width = 400px]]
 
 6. Use a basic code to test the end-node connecting with the LoRa network and the gateway forwarding these messages to TTN's backend. We are going to use the [TheThingsMessage Example](https://github.com/TheThingsNetwork/arduino-device-lib/blob/master/examples/TheThingsMessage/Send/Send.ino) that uses OTAA and sends some simulated sensors data. For further reading go to [TTN Arduino Library Usage Guide](https://www.thethingsnetwork.org/docs/devices/arduino/usage.html).  
 
@@ -80,8 +80,8 @@ devicedata_t data = api_DeviceData_init_default;
 2. Upload the code to your Due board and open the console.
 3. After configuring the channels, it will try to join through OTAA. If you failed to join, check the object parameters (`fsb` and `sf`), `appEui` and `appKey`.
 
-<img src="/images/lorawan/arduino_ttn_joinstatus.png" height="200"/>
+[[/images/lorawan/arduino_ttn_joinstatus.png | width = 400px]]
 
 4. Go to your device on TTN Console and check its status/frames up. You may also check the Data tab.
 
-<img src="/images/lorawan/ttn_application_Data.png" height="200"/>
+[[/images/lorawan/ttn_application_Data.png | width = 400px]]
