@@ -31,8 +31,8 @@ To use the n-fuse mPCIe Lora concentrator, we recommend you to follow [these ins
 After following the instructions mentioned above, we assume that you also did the [TTN console](https://console.thethingsnetwork.org/gateways) configuration, so we can start testing.
 
 ## [FUTURE] RAK2247
-<img src="https://cdn.shopify.com/s/files/1/0177/8784/6756/products/rak2247-2_757x.progressive.png?v=1577337163" width="300"/>
-
+[[/images/lorawan/RN2247.png | width = 300px]]
+ 
 # Testing your gateway
 To test if our gateway is working we used an [Arduino DUE](https://store.arduino.cc/usa/due), mainly because of the 3.3v logic, and an [RN2903 from microchip](https://www.microchip.com/wwwproducts/en/RN2903), both with US frequency bands (US902-928).
 
@@ -92,4 +92,4 @@ devicedata_t data = api_DeviceData_init_default;
 
 4. Go to your device on TTN Console and check its status/frames up. You may also check the Data tab.
 
-[[/images/lorawan/ttn_application_Data.png | width = 400px]]
+[[/images/lorawan/ttn_application_Data.png | width = 550px]]
