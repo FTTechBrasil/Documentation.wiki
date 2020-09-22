@@ -2,6 +2,9 @@
   * [Industrial IoT Gateway](./Industrial-IoT-Gateway)
     * [First Use](./Industrial-IoT-Gateway%3A-First-Use)
     * [Flashing The Raspberry OS](./Industrial-IoT-Gateway%3A-Flashing-The-Raspberry-OS)
+    * Communication
+      * [DigiMesh (XBee)](./Industrial-IoT-Gateway%3A-Communication%3A-DigiMesh-(XBee))
+      * [LoRaWAN](./Industrial-IoT-Gateway%3A-Communication%3A-LoRaWAN)
     * [AWS](./Industrial-IoT-Gateway%3A-AWS)
       * [Greengrass](./Industrial-IoT-Gateway%3A-AWS%3A-Greengrass)
         * [Start On Boot](./Industrial-IoT-Gateway%3A-AWS%3A-Greengrass%3A-Start-On-Boot)

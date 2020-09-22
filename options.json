@@ -11,6 +11,8 @@
       "Industrial-IoT-Gateway.md",
       "Industrial-IoT-Gateway:-First-Use.md",
       "Industrial-IoT-Gateway:-Flashing-The-Raspberry-OS.md",
+      "Industrial-IoT-Gateway:-Communication:-DigiMesh-(XBee).md",
+      "Industrial-IoT-Gateway:-Communication:-LoRaWAN.md",
       "Industrial-IoT-Gateway:-AWS.md",
       "Industrial-IoT-Gateway:-AWS:-Greengrass.md",
       "Industrial-IoT-Gateway:-AWS:-Greengrass:-Start-On-Boot.md",
