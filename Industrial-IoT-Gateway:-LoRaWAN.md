@@ -12,8 +12,8 @@ apt-get install git
 First, while the Gateway is off, connect your mPCIe LoRaWAN card into it and check the locks to see if it's secured. Then, connect a UFL antenna according to your protocol.
 
 If you want to configure one concentrator that isn't in the list below, you will need to know the reset and the enable pin.  
-**Industrial IoT Gateway mPCIe Reset Pin:** 39  
-**Industrial IoT Gateway mPCIe Enable Pin:** 45
+**mPCIe Reset Pin:** 39  
+**mPCIe Enable Pin:** 45
 
 ## n-Fuse LRWCCx-MPCIE
 <img src="https://www.n-fuse.co/assets/products/lrwccx/lrwccx-mpcie_w_shield_w_label_500.png" width="300"/>
