@@ -1,7 +1,5 @@
-# Introduction
-We will be going through on how to set your Gateway to receive the packages and forward them to [The Things Network](https://www.thethingsnetwork.org/) backend service.
-
 # Table of Contents
+- [Introduction](#Introduction)
 - [Installing Dependencies](#Installing-Dependencies)
 - [Gateway Setup](#Gateway-Setup)
   - [n-Fuse LRWCCx-MPCIE](#n-fuse-lrwccx-mpcie)
@@ -9,6 +7,9 @@ We will be going through on how to set your Gateway to receive the packages and 
 - [Testing your gateway](#Testing-your-gateway)
   - [Setup](#setup)
   - [Testing](#testing)
+
+# Introduction
+We will be going through on how to set your Gateway to receive the packages and forward them to [The Things Network](https://www.thethingsnetwork.org/) backend service.
 
 # Installing Dependencies
 We are going to use git to clone some packages, so be sure to install it.
