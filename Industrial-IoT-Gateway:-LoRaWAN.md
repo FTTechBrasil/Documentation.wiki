@@ -18,6 +18,70 @@ If you want to configure one concentrator that isn't in the list below, you will
 ## n-Fuse LRWCCx-MPCIE
 <img src="https://www.n-fuse.co/assets/products/lrwccx/lrwccx-mpcie_w_shield_w_label_500.png" width="300"/>
 
+To use the n-fuse mPCIe Lora concentrator, we recommend you to follow [these instructions](https://github.com/SWoto/nfuse-lora). However, if you want to do it in another way, we suggest you take a look at [picoGW_packet_forwarder](https://github.com/Lora-net/picoGW_packet_forwarder) and [picoGW_hal](https://github.com/Lora-net/picoGW_hal).
+
+After following the instructions mentioned above, we assume that you also did the [TTN console](https://console.thethingsnetwork.org/gateways) configuration, so we can start testing.
+
 ## [FUTURE] RAK2247
 <img src="https://cdn.shopify.com/s/files/1/0177/8784/6756/products/rak2247-2_757x.progressive.png?v=1577337163" width="300"/>
 
+# Testing your gateway
+To test if our gateway is working we used an [Arduino DUE](https://store.arduino.cc/usa/due), mainly because of the 3.3v logic, and an [RN2903 from microchip](https://www.microchip.com/wwwproducts/en/RN2903), both with US frequency bands (US902-928).
+
+## Setup
+
+1. You only need to connect four pins from the RN2903 to the Arduino Due.  
+  
+| RN2903 | Due |
+|:------:|:---:|
+| 3.3    | 3.3 |
+| GND    | GND |
+| UARTRX | TX1 |
+| UARTTX | RX1 |
+
+2. Install the Arduino Due board by going to `Tools>Board>Board Manager` and searching for `Arduino SAM Boards (32-bits ARM Cortex-M3)` and hitting install. If you have further questions, please check [Getting started with the Arduino Due](https://www.arduino.cc/en/Guide/ArduinoDue).
+
+3. Install [TTN's library](https://www.thethingsnetwork.org/docs/devices/arduino/ide.html#setup).
+
+4. [Add an application on TTN](https://www.thethingsnetwork.org/docs/applications/add.html).
+
+5. [Register a new device](https://www.thethingsnetwork.org/docs/devices/registration.html). Here, let the default Over The Air Activation, and use the RN2903 EUI when registering. If you don't know your Device EUI and don't have any easy way to send an AT Commands to it, you can upload a TTNs library example and just replace the defined freqPlan, then it will print your Device EUI.
+
+<img src="/images/lorawan/rn2903_deviceeui.png" height="200"/>
+
+6. Use a basic code to test the end-node connecting with the LoRa network and the gateway forwarding these messages to TTN's backend. We are going to use the [TheThingsMessage Example](https://github.com/TheThingsNetwork/arduino-device-lib/blob/master/examples/TheThingsMessage/Send/Send.ino) that uses OTAA and sends some simulated sensors data. For further reading go to [TTN Arduino Library Usage Guide](https://www.thethingsnetwork.org/docs/devices/arduino/usage.html).  
+
+    - Change the `appEui` and `appKey` variables accordingly to the values found on your console.  
+
+    - Change the spreading factor (SF) and frequency subband (FSB) in the object declaration: `TheThingsNetwork ttn(loraSerial, debugSerial, freqPlan, sf, fsb);`. Here we used sf=8 and fsb=1. Remember to check the used FSB on your gateway's `global_config.json` file.  
+
+    - Change the `freqPlan`.  
+
+In the end, you should have something like this:
+```cpp
+// Set your AppEUI and AppKey
+const char *appEui = "70B3D57ED00350DB";
+const char *appKey = "0E9CA79F5ECB12FAEDEFF8790CB9A491";
+
+#define loraSerial Serial1
+#define debugSerial Serial
+
+// Replace REPLACE_ME with TTN_FP_EU868 or TTN_FP_US915
+#define freqPlan TTN_FP_US915
+
+TheThingsNetwork ttn(loraSerial, debugSerial, freqPlan, 8, 1);
+
+devicedata_t data = api_DeviceData_init_default;
+```
+
+## Testing
+
+1. Check if your gateway's Status on TTN is connected.
+2. Upload the code to your Due board and open the console.
+3. After configuring the channels, it will try to join through OTAA. If you failed to join, check the object parameters (`fsb` and `sf`), `appEui` and `appKey`.
+
+<img src="/images/lorawan/arduino_ttn_joinstatus.png" height="200"/>
+
+4. Go to your device on TTN Console and check its status/frames up. You may also check the Data tab.
+
+<img src="/images/lorawan/ttn_application_Data.png" height="200"/>
