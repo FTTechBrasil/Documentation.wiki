@@ -3,6 +3,8 @@
 - [Installing Dependencies](#Installing-Dependencies)
 - [Gateway Setup](#Gateway-Setup)
   - [n-Fuse LRWCCx-MPCIE](#n-fuse-lrwccx-mpcie)
+    - [About](#about)
+    - [How to use](#how-to-use)
   - [[FUTURE] RAK2247](future-rak2247)
 - [Testing your gateway](#Testing-your-gateway)
   - [Setup](#setup)
@@ -25,6 +27,20 @@ If you want to configure one concentrator that isn't in the list below, you will
 
 ## n-Fuse LRWCCx-MPCIE
 <img src="https://www.n-fuse.co/assets/products/lrwccx/lrwccx-mpcie_w_shield_w_label_500.png" width="300"/>
+
+### About
+
+The LRWCCx-MPCI is a family of LoRaWAN® concentrator cards in mini PCIe form factor based on Semtechs SX1301 or SX1308 chipset. An LRWCC card enables OEMs and system integrators to build high-performance, certified LoRaWAN® gateway solutions. Moreover it allows to retrofit existing routers and other edge-level network equipment with LoRaWAN® gateway capabilities.
+
+- Output power level up to 21 dBm
+- Firmware upgradeable via USB DFU
+- External U.FL connector 50 Ω impedance
+- Up to -139dBm sensitivity with SX1257 or SX1255 Tx/Rx front-end
+- Simultaneously receive 8 LoRa® channels multi-data rates (SF7 ~ SF12 / 125 kHz) + 2 mono-data rate (LoRa® 250 / 500 kHz and FSK 50 kbps)
+
+LoRa® and LoRaWAN® are registered trademark of Semtech Corporation.
+
+### How to use
 
 To use the n-fuse mPCIe Lora concentrator, we recommend you to follow [these instructions](https://github.com/SWoto/nfuse-lora). However, if you want to do it in another way, we suggest you take a look at [picoGW_packet_forwarder](https://github.com/Lora-net/picoGW_packet_forwarder) and [picoGW_hal](https://github.com/Lora-net/picoGW_hal).
 
