@@ -7,7 +7,9 @@
 
 
 # Setting up the Gateway
-Ensure that the **boot jumper** is set to **USB** instead of PI. You can find the boot jumper between the Power Input, HDMI, and USB.
+Ensure that the **boot jumper** is set to **BOOT** instead of PI. You can find the boot jumper between the Power Input, HDMI, and USB. Also, you don't need to connect the power source, only the microUSB will be enough.
+
+[[/images/fttech/IIoT_Gateway_Board.png | width = 450px]]
 
 # [Windows] RPi Boot
 ## Install the necessary drivers and programs
@@ -63,6 +65,8 @@ If you are using the Raspberry Pi Imager, you can use this section regardless of
 1. Select the [desired image](https://www.raspberrypi.org/downloads/raspberry-pi-os/). We recommend the Raspberry PI OS Lite to use with headless environments, tough for a quick trial the Raspberry PI OS Full might be easier.
 1. Select the boot drive that we just mounted in the SD Card option and click **WRITE**.
 
+# Finish
+Now that we have flashed the eMMC with a fresh OS, you can go to [First Use](https://github.com/FTTechBrasil/Documentation/wiki/Industrial-IoT-Gateway%3A-First-Use) and see if you can connect to it using SSH. If you're going to do this, don't remove the USB cable and the jumper. If don't but want to connect using SSH remember to create an `ssh` file before removing the USB and the jumper back to `PI`.
 
 # Useful Links
 [Raspberry Pi Tutorial](https://www.raspberrypi.org/documentation/hardware/computemodule/cm-emmc-flashing.md)  
