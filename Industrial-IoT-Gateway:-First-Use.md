@@ -46,16 +46,35 @@ To find the correct device, we are going to scan all things connected to the loc
 **[Windows]** `arp -a | findstr b8-27-eb`  
 **[OSX]** `arp -na | grep -i b8:27:eb`
 
+[[/images/fttech/ssh_terminal_raspberry_ip.png | width = 450px]]
+
 ❗ If you can't find your board when using the CL, try the Angry IP Scanner.
 
 # SSH Connection
-Basically that is all that is to do. Just connect to your device with the program that you want. If you want some recommendations, we do use [Visual Studio Code](https://code.visualstudio.com/).
+Basically that is all that is to do. Just connect to your device with the program that you want or just use terminal. If you want some recommendations, we do use [Visual Studio Code](https://code.visualstudio.com/).
 
-1. Go to the extensions option, look for "SSH" and install the one made by Microsoft. 
+# [OSX | Linux] Terminal
+
+The basic syntax of connecting to SSH is as follows:
+```bash
+ssh user@IP-Address
+```
+Replace `user` and `IP-Address` with the username and IP on the board. Hit return/enter to execute the command.
+
+[[/images/fttech/ssh_terminal_raspberry_connection.png | width = 500px]]
+
+The first time you connect to the server, you will be asked to verify the public key of the server. On future connections, the client will reference this verified public key to ensure that you are still connecting to the same server by referencing the known_hosts file.
+
+# VSCode
+1. Go to the extensions marketplace, search for [ms-vscode-remote.remote-ssh](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-ssh) and install the one made by Microsoft.
 1. Press F1, type SSH and chose the option "Add new SSH Host".
     1. "Enter SSH Connection Command": `ssh user@ipaddress`. If not changed before, the user is `pi`.
 1. Press F1, type SSH and chose the option "Connect to Host".
-    1. Type your password. If not changed before, the password is `raspberry`.
+    1. Type your password. The default password is `raspberry`.
+
+[[/images/fttech/ssh_vscode_addnewhost.png | width = 400px]]
+
+[[/images/fttech/ssh_vscode_in.png | width = 500px]]
 
 Now that you are connected to your raspberry, you can run programs, update it, change the configuration, navigate through files, etc.
 
