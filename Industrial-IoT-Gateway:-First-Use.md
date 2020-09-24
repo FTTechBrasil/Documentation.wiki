@@ -36,8 +36,12 @@ Although we prefer to use this program, use it at your own risk. Angry IP Scanne
 
 After those steps, just press Start and it will show you all the devices. Then you can easily find the Gateway board named Raspberry.
 
+[[/images/fttech/ssh_angryipscanner_raspberry_ip.png | width = 450px]]
+
+In the image we can see at the board's ip address, the MAC Vendor "Raspberry Pi Fundation" and also the hostname: "raspberrypi.local", from this we can confirm that it's pretty easy to find the needed ip address.
+
 ## Command Line
-To find the correct device, we are going to scan all things connected to the local network looking for the right MAC address. All raspberry devices MAC addresses start with B8:27:EB. So, if you have many of them, you may want to run the command before you connect your board with the Ethernet cable and power it on, to find the new device after it.
+To find the correct device, we are going to scan all things connected to the local network looking for the right MAC address. All raspberry devices MAC addresses start with B8:27:EB (check image above - red line). So, if you have many of them, you may want to run the command before you connect your board with the Ethernet cable and power it on, to find the new device after it.
 
 **[Windows]** `arp -a | findstr b8-27-eb`  
 **[OSX]** `arp -na | grep -i b8:27:eb`
