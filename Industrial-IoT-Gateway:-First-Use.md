@@ -38,7 +38,7 @@ After those steps, just press Start and it will show you all the devices. Then y
 
 [[/images/fttech/ssh_angryipscanner_raspberry_ip.png | width = 450px]]
 
-In the image we can see at the board's ip address, the MAC Vendor "Raspberry Pi Fundation" and also the hostname: "raspberrypi.local", from this we can confirm that it's pretty easy to find the needed ip address.
+In the image we can see at the board's ip address, the MAC Vendor "Raspberry Pi Foundation" and also the hostname: "raspberrypi.local", from this we can confirm that it's pretty easy to find the needed ip address.
 
 ## Command Line
 To find the correct device, we are going to scan all things connected to the local network looking for the right MAC address. All raspberry devices MAC addresses start with B8:27:EB (check image above - red line). So, if you have many of them, you may want to run the command before you connect your board with the Ethernet cable and power it on, to find the new device after it.
@@ -51,7 +51,7 @@ To find the correct device, we are going to scan all things connected to the loc
 ❗ If you can't find your board when using the CL, try the Angry IP Scanner.
 
 # SSH Connection
-Basically that is all that is to do. Just connect to your device with the program that you want or just use terminal. If you want some recommendations, we do use [Visual Studio Code](https://code.visualstudio.com/).
+Basically, that is all that is to do. Just connect to your device with the program that you want or just use the terminal. If you want some recommendations, we do use [Visual Studio Code](https://code.visualstudio.com/).
 
 # [OSX | Linux] Terminal
 
@@ -76,6 +76,6 @@ The first time you connect to the server, you will be asked to verify the public
 
 [[/images/fttech/ssh_vscode_in.png | width = 500px]]
 
-For further information about the procedure using VSCode, please check [Microsoft oficial guide](https://code.visualstudio.com/docs/remote/ssh-tutorial)
+For further information about the procedure using VSCode, please check [Microsoft official guide](https://code.visualstudio.com/docs/remote/ssh-tutorial).
 
 Now that you are connected to your raspberry, you can run programs, update it, change the configuration, navigate through files, etc.
