@@ -24,7 +24,7 @@ Now that you are able to see a `boot` drive in your computer, create a file name
 
 [[https://hackernoon.com/hn-images/0*z9-QmlW-rVcKeWCq.png | width = 700px]]
 
-Then remove your USB and connect the power source and ethernet cable.
+Then remove your USB, change the jumper back to PI, and connect the power source and ethernet cable.
 
 [[/images/fttech/Industrial iot Gateway_External_Connected.png | width = 500px]]
 
