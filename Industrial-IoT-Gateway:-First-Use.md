@@ -7,22 +7,26 @@
 - [SSH Connection](#SSH-Connection)
 
 # Introduction
-By headless we mean that you won't need a monitor to use as it's head. Neither keyboard and mouse. By following the instructions below, you can create a headless Raspberry Pi that's ready for remote access before you boot it up for the very first time.
+Here we are going to show you how to connect to your gateway in a headless manner, meaning that you won't need a monitor to use as it's head, neither keyboard and mouse. By following the instructions below you will be able to connect to it using SSH, so you can code, configure, upload and download files, etc.
 
 You will need:
-* Raspberry Pi
+* Raspberry Pi Compute Module
 * Micro USB cable
 * Ethernet Cable
 * 5V/12V DV Power Source (Check internal connection)
 
 # Boot Mode
-You need to set the board into boot mode to read the pi compute module, like we [instructed here](https://github.com/FTTechBrasil/Documentation/wiki/Industrial-IoT-Gateway:-Flashing-The-Raspberry-OS#Windows-RPi-Boot).
+You need to set the board into boot mode to read the pi compute module, like we [instructed here](https://github.com/FTTechBrasil/Documentation/wiki/Industrial-IoT-Gateway:-Flashing-The-Raspberry-OS#Windows-RPi-Boot). 
 
-After connecting with your board, create a file named "ssh", without any extension's format or content.
+[[/images/fttech/IIoT_Gateway_Board.png | width = 450px]]
 
-![](https://hackernoon.com/hn-images/0*z9-QmlW-rVcKeWCq.png)
+Now that you are able to see a `boot` drive in your computer, create a file named "ssh", without any extension's format or content.
 
-Now, remove your USB and power off the board.
+[[https://hackernoon.com/hn-images/0*z9-QmlW-rVcKeWCq.png | width = 700px]]
+
+Then remove your USB and connect the power source and ethernet cable.
+
+[[/images/fttech/Industrial iot Gateway_External_Connected.png | width = 500px]]
 
 # Find the board`s IP address
 We are going to go through two options on how to find it.
