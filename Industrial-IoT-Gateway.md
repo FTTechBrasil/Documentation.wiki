@@ -1,6 +1,13 @@
 # Introduction
 
-Our goal with this board is to integrate the industrial environment through an easily configurable and powerful device, like the [Raspberry Pi Compute Module](https://www.raspberrypi.org/products/compute-module-3-plus/?variant=compute-module-3plus-32gb).
+Our goal with this board is to integrate an easily configurable and powerful device, like the [Raspberry Pi Compute Module](https://www.raspberrypi.org/products/compute-module-3-plus/?variant=compute-module-3plus-32gb) together with an IP67 enclosure and connectors to keep your process running even in harsh industrial environments. 
+
+[[/images/fttech/IIoT_External_Layout_Photo.png | width = 300px]]
+
+Our IIoT gateway has an mPCIe input, suitable for industrial automation and any other shock / vibration sensitive application, that also has a large variety com compatible boards.
+
+[[/images/fttech/IIoT_External_Layout.png | width = 300px]]
+
 
 # Why Pi Compute?
 <img src="https://www.distrelec.biz/Web/WebShopImages/landscape_large/1-/01/RASP_CM3_30133351-01.jpg" width="300"/>  
