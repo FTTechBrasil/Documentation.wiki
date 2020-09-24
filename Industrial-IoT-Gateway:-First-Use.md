@@ -76,5 +76,6 @@ The first time you connect to the server, you will be asked to verify the public
 
 [[/images/fttech/ssh_vscode_in.png | width = 500px]]
 
-Now that you are connected to your raspberry, you can run programs, update it, change the configuration, navigate through files, etc.
+For further information about the procedure using VSCode, please check [Microsoft oficial guide](https://code.visualstudio.com/docs/remote/ssh-tutorial)
 
+Now that you are connected to your raspberry, you can run programs, update it, change the configuration, navigate through files, etc.
