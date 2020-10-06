@@ -24,6 +24,11 @@ Now that you are able to see a `boot` drive in your computer, create a file name
 
 [[https://hackernoon.com/hn-images/0*z9-QmlW-rVcKeWCq.png | width = 700px]]
 
+If you're using Linux/OSX, you can just replace the PATH_TO_DRIVE variable and run: 
+```bash
+echo >> PATH_TO_DRIVE/boot/ssh
+```
+
 Then remove your USB, change the jumper back to PI, and connect the power source and ethernet cable.
 
 [[/images/fttech/Industrial iot Gateway_External_Connected.png | width = 500px]]
