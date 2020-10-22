@@ -21,7 +21,7 @@ We are going to use git to clone some packages, so be sure to install it.
 apt-get install git
 ```
 # Gateway Setup
-First, while the Gateway is off, connect your mPCIe LoRaWAN card into it and check the locks to see if it's secured. Then, connect a UFL antenna according to your protocol.
+First, while the Gateway is off, connect your mPCIe LoRaWAN card to it and check the locks to see if it's secured. Then, connect a UFL antenna according to your protocol.
 
 If you want to configure one concentrator that isn't in the list below, you will need to know the reset and the enable pin.  
 **mPCIe Reset Pin:** 39  
@@ -32,7 +32,7 @@ If you want to configure one concentrator that isn't in the list below, you will
 
 ### About
 
-The LRWCCx-MPCI is a family of LoRaWAN® concentrator cards in mini PCIe form factor based on Semtechs SX1301 or SX1308 chipset. An LRWCC card enables OEMs and system integrators to build high-performance, certified LoRaWAN® gateway solutions. Moreover it allows to retrofit existing routers and other edge-level network equipment with LoRaWAN® gateway capabilities.
+The LRWCCx-MPCI is a family of LoRaWAN® concentrator cards in mini PCIe form factor based on Semtechs SX1301 or SX1308 chipset. An LRWCC card enables OEMs and system integrators to build high-performance, certified LoRaWAN® gateway solutions. Moreover, it allows to retrofit existing routers and other edge-level network equipment with LoRaWAN® gateway capabilities.
 
 - Output power level up to 21 dBm
 - Firmware upgradeable via USB DFU
@@ -55,24 +55,24 @@ After following the instructions mentioned above, we assume that you also did th
 
 The RAK2247 WisLink LPWAN Concentrator is a LoRa Concentrator module with mini-PCIe form factor based on the SX1301. This enables easy integration into routers and other networking equipment, adding gateway capabilities. The module can be used in any embedded platform offering a mini-PCIe slot with an SPI or USB connection.
 
-Despite its small size this is an 8 channel concentrator module. By integrating it together with a computing core a fully fledged gateway solution can easily be created.
+Despite its small size this is an 8 channel concentrator module. By integrating it together with a computing core a fully-fledged gateway solution can easily be created.
 
 - Mini PCIe form factor, mounted heat-sink.
-- SX1301 base band processor emulates 49 x LoRa demodulators, 10 parallel demodulation paths. It supports 8 uplinks channel and 1 downlink channel.
+- SX1301 base band processor emulates 49 x LoRa demodulators, 10 parallel demodulation paths. It supports 8 uplinks channels and 1 downlink channel.
 - 2 x SX125x Tx/Rx front-ends high/low frequency.
 - Built-in FT2232H for SPI to USB 2.0 conversion (optional).
 - Operates at 3.3 V, making it compatible with standard 3G/LTE card slots of Mini PCI-e type.
 - Tx power up to 25 dBm, Rx sensitivity down to -139 dBm @ SF12, BW 125 kHz.
 - Supports the LoRaWAN 1.0.2 protocol.
-- Supports global license-free frequency band (EU433, CN470, IN865, EU868, US915, AU915, KR920, AS920 and AS923).
+- Supports global license-free frequency band (EU433, CN470, IN865, EU868, US915, AU915, KR920, AS920, and AS923).
 
 LoRa® and LoRaWAN® are registered trademark of Semtech Corporation.
 
 ### How to use
 
-Rak has a good documentation built on top of its products and this one isn't an exeption. [Here](https://docs.rakwireless.com/Product-Categories/WisLink/RAK2247/Quickstart/#quick-start-guide) you can find how to start using it but we will explain it.
+Rak has good documentation built on top of its products and this one isn't an exception. [Here](https://docs.rakwireless.com/Product-Categories/WisLink/RAK2247/Quickstart/#quick-start-guide) you can find how to start using it but we will explain it.
 
-You can follow their documentation linked before or our guide to help you. What we did is shorten the steps by using a script, so you have less work to do.
+You can follow their documentation linked before or [our guide](https://github.com/FTTechBrasil/Documentation/wiki/Industrial-IoT-Gateway:-Communication:-LoRaWAN:-RAK2247) to help you. What we did is shorten the steps by using a script, so you have less work to do.
 
 # Testing your gateway
 To test if our gateway is working we used an [Arduino DUE](https://store.arduino.cc/usa/due), mainly because of the 3.3v logic, and an [RN2903 from microchip](https://www.microchip.com/wwwproducts/en/RN2903), both with US frequency bands (US902-928).
