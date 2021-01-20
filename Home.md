@@ -6,6 +6,7 @@ Welcome to the FTTech wiki!
 
 **Table of Contents**
   * [Home](./Home)
+  * [Safety Advice (Precautions)](./Safety-Advice-(Precautions))
   * [Industrial IoT Gateway](./Industrial-IoT-Gateway)
     * [First Use](./Industrial-IoT-Gateway%3A-First-Use)
     * [Flashing The Raspberry OS](./Industrial-IoT-Gateway%3A-Flashing-The-Raspberry-OS)
