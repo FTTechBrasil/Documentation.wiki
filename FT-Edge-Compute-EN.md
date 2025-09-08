@@ -11,13 +11,13 @@ Watch the video to see the FT Edge Compute in action and understand its key feat
 ## Key Highlights
 
 *   **Powerful Edge Computing:** Performs local storage (datalogger), timestamping (RTC), and on-device data analytics for real-time processing and rapid decision-making.
-*   **Essential Native Connectivity:** Features integrated Gigabit Ethernet (with performance equivalent to Raspberry Pi 4), dual-band Wi-Fi (2.4 GHz and 5.0 GHz), and Bluetooth Low Energy (BLE) 5.0, requiring no additional modules.
+*   **Essential Native Connectivity:** Features integrated Gigabit Ethernet, dual-band Wi-Fi (2.4 GHz and 5.0 GHz), and Bluetooth Low Energy (BLE) 5.0, requiring no additional modules.
 *   **Advanced Modular Expandability:**
     *   **Up to 2 MikroBUS Slots:** Compatible with over 700 "Click Boards" for integrating industrial interfaces (RS485/RS232, 4-20 mA), analog and digital inputs/outputs, various sensors, and additional peripherals.
-    *   **Up to 2 mPCIe Slots:** Allows integration of cellular modems (LTE, LTE-M, NB-IoT, GSM, LoRaWAN), extra storage, specific accelerators, or dedicated processing modules.
+    *   **Up to 2 mPCIe Slots:** Allows integration of cellular modems LTE, LTE-M, NB-IoT, GSM, LoRaWAN, extra storage, specific accelerators, or dedicated processing modules.
 *   **Industrial Robustness:** Aluminum enclosure with IP65 protection and passive thermal dissipation, suitable for harsh environments.
 *   **Flexible Power Options:** Operates on 12 VDC (power supply sold separately) and offers "Smart Power" options for compatibility with 110/220 VAC, Power over Ethernet (PoE - with external module), solar power, and batteries.
-*   **Open and Flexible Software:** Runs Linux, supporting services, containers (Docker/Podman), and various IIoT stacks, including Python, Node-RED, Go, C/C++, MQTT, HTTPS/REST, Modbus, and OPC UA.
+*   **Open and Flexible Software:** Runs Linux, supporting services, containers Docker/Podman, and various IIoT stacks, including Python, Node-RED, Go, C/C++, MQTT, HTTPS/REST, Modbus, and OPC UA.
 
 ## Detailed Technical Specifications
 
@@ -28,11 +28,11 @@ Watch the video to see the FT Edge Compute in action and understand its key feat
 
 ### Memory and Storage
 *   **RAM:** Options of 1GB, 2GB, 4GB, or 8GB LPDDR4-3200 SDRAM with ECC (Error-Correcting Code), depending on the variant.
-*   **Internal Storage:** 8 GB, 16 GB, or 32 GB eMMC, or no eMMC, depending on the variant.
+*   **Internal Storage:** 8 GB, 16 GB, or 32 GB eMMC, depending on the variant.
 *   **Storage Expansion:** Dedicated slot for a microSD card, allowing for increased capacity and/or system recovery.
 
 ### Network and Communications (Native)
-*   **Ethernet:** 10/100/1000 Mb/s (Gigabit Ethernet), compliant with IEEE 802.3u/ab standards, with performance equivalent to Raspberry Pi 4.
+*   **Ethernet:** 10/100/1000 Mb/s (Gigabit Ethernet), compliant with IEEE 802.3u/ab standards.
 *   **Wi-Fi:** Supports 2.4 GHz and 5.0 GHz bands, compliant with IEEE 802.11 b/g/n/ac.
 *   **Bluetooth:** Version 5.0 with Bluetooth Low Energy (BLE).
 
@@ -65,7 +65,6 @@ Watch the video to see the FT Edge Compute in action and understand its key feat
 *   **Protection Rating:** IP65 (total protection against dust and water jets).
 *   **Dimensions (L x H x D):** 120 mm x 71.3 mm x 140 mm.
 *   **Operating Temperature:** –20ºC to 75ºC.
-*   **Operating Humidity:** Non-condensing.
 
 ## Software and Applications
 
