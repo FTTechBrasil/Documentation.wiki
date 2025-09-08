@@ -1,4 +1,4 @@
-# FT Edge Compute: O seu Gateway Industrial Inteligente
+# FT Edge Compute
 
 ## Visão Geral
 
