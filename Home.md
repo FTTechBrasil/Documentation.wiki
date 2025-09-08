@@ -7,4 +7,4 @@ Welcome to the FTTech wiki!
 **Table of Contents**
   * [Home](./Home)
   * [Safety Advice (Precautions)](./Safety-Advice-(Precautions))
-  * [Industrial IoT Gateway](./Industrial-IoT-Gateway)
+  * [FT Edge Compute - PTBR](./FT-Edge-Compute)
