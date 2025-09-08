@@ -10,14 +10,14 @@ Assista ao vídeo para ver o FT Edge Compute em ação e entender suas principai
 
 ## Principais Destaques
 
-*  **Computação de Borda Avançada:** Processamento e análise de dados *on-device* para minimizar latência e volume de dados na rede, com armazenamento local robusto para persistência.
-*  **Conectividade Nativa Abrangente:** Múltiplas interfaces padrão: Ethernet, Wi-Fi e Bluetooth Low Energy (BLE), facilitando a integração em diversas infraestruturas de rede.
-*  **Ethernet Gigabit:** Suporte a 10/100/1000 Mb/s (IEEE 802.3u/ab) para alta taxa de transferência e compatibilidade com redes Gigabit.
-*  **Extensibilidade Modular:** Até dois *slots* MikroBUS e dois *slots* mPCIe permitem personalização com uma vasta gama de módulos para requisitos específicos.
-*  **Ecossistema de Comunicação Industrial:** Suporte a RS485/RS232 (Modbus RTU), 4-20 mA, LTE, LTE-M, NB-IoT, GSM, XBee, Zigbee e LoRaWAN via módulos de expansão.
-*  **Gerenciamento de Energia Flexível:** Alimentado por 12 VDC (fonte vendida separadamente), oferece opções de Smart Power para operação via AC (110/220 VAC), PoE, energia solar e baterias, garantindo operação contínua e eficiente.
-*  **Design Industrial Robusto:** Gabinete de alumínio IP65 com dissipação térmica passiva, ideal para ambientes industriais severos, sem necessidade de ventiladores.
-*  **Ambiente de Software Aberto:** Execução de Linux permite o uso de múltiplos *frameworks* e *stacks* de IIoT, oferecendo liberdade para desenvolvimento e implantação de aplicações personalizadas.
+*   **Computação de Borda Poderosa:** Realiza armazenamento local (datalogger), timestamping (RTC) e análise de dados on-device para processamento em tempo real e decisões rápidas.
+*   **Conectividade Nativa Essencial:** Dispõe de portas Ethernet Gigabit (com desempenho equivalente ao Raspberry Pi 4), Wi-Fi de banda dupla (2.4 GHz e 5.0 GHz) e Bluetooth Low Energy (BLE) 5.0 integrados, sem a necessidade de módulos adicionais.
+*   **Expansibilidade Modular Avançada:**
+    *   **Até 2 Slots MikroBUS:** Compatível com mais de 700 "Click Boards" para integração de interfaces industriais (RS485/RS232, 4-20 mA), entradas/saídas analógicas e digitais, sensores diversos e periféricos adicionais.
+    *   **Até 2 Slots mPCIe:** Permite a integração de modems celulares (LTE, LTE-M, NB-IoT, GSM, LoRaWAN), armazenamento extra, aceleradores específicos ou módulos de processamento dedicados.
+*   **Robustez Industrial:** Gabinete de alumínio com proteção IP65 e dissipação térmica passiva, adequado para ambientes severos.
+*   **Alimentação Flexível:** Opera com 12 VDC (fonte vendida separadamente) e oferece opções "Smart Power" para compatibilidade com 110/220 VAC, Power over Ethernet (PoE - com módulo externo), energia solar e baterias.
+*   **Software Aberto e Flexível:** Executa Linux, suportando serviços, contêineres (Docker/Podman) e diversas stacks de IIoT, incluindo Python, Node-RED, Go, C/C++, MQTT, HTTPS/REST, Modbus e OPC UA.
 
 ## Especificações Técnicas Detalhadas
 
