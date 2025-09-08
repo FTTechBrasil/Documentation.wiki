@@ -2,6 +2,12 @@
 
 The **FT Edge Compute** is a robust and versatile edge computing device specifically designed for Industry 4.0 and Industrial Internet of Things (IIoT) applications. It integrates local data processing, native connectivity, and extensive modular expandability within an IP65 aluminum industrial enclosure, ensuring reliable operation in challenging environments. With Linux OS support and a vast communication ecosystem, the FT Edge Compute is the ideal solution for IIoT gateways, remote telemetry, monitoring, and industrial automation.
 
+### Product Showcase Video
+
+Watch the video to see the FT Edge Compute in action and understand its key features and use cases.
+
+[![FT Edge Compute Showcase](https://img.youtube.com/vi/AUFiYagPdAU/hqdefault.jpg)](<div className="video-container mb-3"><iframe width="100%" height="315" src="https://www.youtube.com/embed/572" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div> "Click to watch: FT Edge Compute - FTTech")
+
 ## Key Highlights
 
 *   **Powerful Edge Computing:** Performs local storage (datalogger), timestamping (RTC), and on-device data analytics for real-time processing and rapid decision-making.
@@ -85,6 +91,5 @@ Running Linux, the FT Edge Compute is a versatile platform for:
 ## References and More Information
 
 *   **Product Page:** [https://www.fttech.com.br/edge-compute/](https://www.fttech.com.br/edge-compute/) 
-*   **Introduction Video:** <div className="video-container mb-3"><iframe width="100%" height="315" src="https://www.youtube.com/embed/AUFiYagPdAU" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div> 
 
 ---
