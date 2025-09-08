@@ -7,4 +7,5 @@ Welcome to the FTTech wiki!
 **Table of Contents**
   * [Home](./Home)
   * [Safety Advice (Precautions)](./Safety-Advice-(Precautions))
-  * [FT Edge Compute - PTBR](./FT-Edge-Compute)
+  * [FT Edge Compute - PT](./FT-Edge-Compute)
+  * [FT Edge Compute - EN](./FT-Edge-Compute-EN)
