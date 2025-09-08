@@ -6,7 +6,9 @@ O **FT Edge Compute** é um dispositivo de computação de borda robusto e vers�
 
 Assista ao vídeo para ver o FT Edge Compute em ação e entender suas principais funcionalidades e casos de uso.
 
-[![Demonstração do FT Edge Compute](https://img.youtube.com/vi/AUFiYagPdAU/hqdefault.jpg)](<div className="video-container mb-3"><iframe width="100%" height="315" src="https://www.youtube.com/embed/630" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div> "Clique para assistir: FT Edge Compute - FTTech")
+[![Demonstração do FT Edge Compute](https://img.youtube.com/vi/AUFiYagPdAU/maxresdefault.jpg)](<div className="video-container mb-3"><iframe width="100%" height="315" src="https://www.youtube.com/embed/281" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div> "Clique para assistir: FT Edge Compute - FTTech")
+
+**<div className="video-container mb-3"><iframe width="100%" height="315" src="https://www.youtube.com/embed/AUFiYagPdAU" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>**
 
 ## Principais Destaques
 
