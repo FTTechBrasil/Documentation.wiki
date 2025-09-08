@@ -87,7 +87,6 @@ O FT Edge Compute, rodando Linux, é uma plataforma versátil para:
 ## Referências e Mais Informações
 
 *   **Página do Produto:** [https://www.fttech.com.br/edge-compute/](https://www.fttech.com.br/edge-compute/) 
-*   **Vídeo de Apresentação:** <div className="video-container mb-3"><iframe width="100%" height="315" src="https://www.youtube.com/embed/AUFiYagPdAU" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div> 
-*   **Documentação (SmartNodes):** [https://www.fttech.com.br/documentacao-smartnodes/](https://www.fttech.com.br/documentacao-smartnodes/) 
+*   **Vídeo de Apresentação:** <div className="video-container mb-3"><iframe width="100%" height="315" src="https://www.youtube.com/embed/AUFiYagPdAU" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>  
 
 ---
