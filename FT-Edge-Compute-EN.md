@@ -11,12 +11,12 @@ Watch the video to see the FT Edge Compute in action and understand its key feat
 ## Key Highlights
 
 *   **Powerful Edge Computing:** Performs local storage (datalogger), timestamping (RTC), and on-device data analytics for real-time processing and rapid decision-making.
-*   **Essential Native Connectivity:** Features integrated Gigabit Ethernet, dual-band Wi-Fi (2.4 GHz and 5.0 GHz), and Bluetooth Low Energy (BLE) 5.0, requiring no additional modules.
+*   **Essential Native Connectivity:** Features integrated Gigabit Ethernet, Wi-Fi 2.4 GHz and 5.0 GHz, and Bluetooth Low Energy (BLE) 5.0, requiring no additional modules.
 *   **Advanced Modular Expandability:**
-    *   **Up to 2 MikroBUS Slots:** Compatible with over 700 "Click Boards" for integrating industrial interfaces (RS485/RS232, 4-20 mA), analog and digital inputs/outputs, various sensors, and additional peripherals.
+    *   **Up to 2 MikroBUS Slots:** Compatible with over 700 "Click Boards" for integrating industrial interfaces RS485/RS232, 4-20 mA, CAN, analog and digital inputs/outputs, various sensors, and additional peripherals.
     *   **Up to 2 mPCIe Slots:** Allows integration of cellular modems LTE, LTE-M, NB-IoT, GSM, LoRaWAN, extra storage, specific accelerators, or dedicated processing modules.
 *   **Industrial Robustness:** Aluminum enclosure with IP65 protection and passive thermal dissipation, suitable for harsh environments.
-*   **Flexible Power Options:** Operates on 12 VDC (power supply sold separately) and offers "Smart Power" options for compatibility with 110/220 VAC, Power over Ethernet (PoE - with external module), solar power, and batteries.
+*   **Flexible Power Options:** Operates on 12 VDC (power supply sold separately) and offers "Smart Power" options for compatibility with 110/220 VAC, Power over Ethernet PoE - with external module, solar power, and batteries.
 *   **Open and Flexible Software:** Runs Linux, supporting services, containers Docker/Podman, and various IIoT stacks, including Python, Node-RED, Go, C/C++, MQTT, HTTPS/REST, Modbus, and OPC UA.
 
 ## Detailed Technical Specifications
@@ -38,7 +38,7 @@ Watch the video to see the FT Edge Compute in action and understand its key feat
 
 ### Expansions and Advanced Connectivity
 *   **MikroBUS Slots:** Up to 2 slots per unit.
-    *   **Industrial Interfaces:** RS485/RS232 (with Modbus RTU support), 4-20 mA.
+    *   **Industrial Interfaces:** RS485/RS232 (with Modbus RTU support), 4-20 mA, CAN and others.
     *   **I/O:** Analog and digital inputs/outputs, signal conditioning, various sensors.
     *   **Others:** Additional Ethernet, specialized peripherals.
 *   **mPCIe Slots:** Up to 2 slots per unit.
