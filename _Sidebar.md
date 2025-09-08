@@ -1,2 +1,2 @@
   * [Home](./Home)
-  * [FT Edge Compute - PTBR](./FT-Edge-Compute)
+  * [FT Edge Compute - PT](./FT-Edge-Compute)
