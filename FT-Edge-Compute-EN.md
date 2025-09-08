@@ -6,7 +6,7 @@ The **FT Edge Compute** is a robust and versatile edge computing device specific
 
 Watch the video to see the FT Edge Compute in action and understand its key features and use cases.
 
-[![FT Edge Compute Showcase](https://img.youtube.com/vi/AUFiYagPdAU/hqdefault.jpg)](<div className="video-container mb-3"><iframe width="100%" height="315" src="https://www.youtube.com/embed/572" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div> "Click to watch: FT Edge Compute - FTTech")
+[![FTTech — Edge Compute](https://img.youtube.com/vi/AUFiYagPdAU/0.jpg)](https://www.youtube.com/watch?v=AUFiYagPdAU)
 
 ## Key Highlights
 
