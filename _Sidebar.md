@@ -1,2 +1,2 @@
   * [Home](./Home)
-  * [FT Edge Compute - PTBR](./Industrial-IoT-Gateway)
+  * [FT Edge Compute - PTBR](./FT-Edge-Compute)
