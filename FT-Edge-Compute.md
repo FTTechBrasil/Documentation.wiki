@@ -11,13 +11,13 @@ Assista ao vídeo para ver o FT Edge Compute em ação e entender suas principai
 ## Principais Destaques
 
 *   **Computação de Borda Poderosa:** Realiza armazenamento local (datalogger), timestamping (RTC) e análise de dados on-device para processamento em tempo real e decisões rápidas.
-*   **Conectividade Nativa Essencial:** Dispõe de portas Ethernet Gigabit (com desempenho equivalente ao Raspberry Pi 4), Wi-Fi de banda dupla (2.4 GHz e 5.0 GHz) e Bluetooth Low Energy (BLE) 5.0 integrados, sem a necessidade de módulos adicionais.
+*   **Conectividade Nativa Essencial:** Dispõe de portas Ethernet Gigabit, Wi-Fi 2.4 GHz e 5.0 GHz e Bluetooth Low Energy (BLE) 5.0 integrados, sem a necessidade de módulos adicionais.
 *   **Expansibilidade Modular Avançada:**
-    *   **Até 2 Slots MikroBUS:** Compatível com mais de 700 "Click Boards" para integração de interfaces industriais (RS485/RS232, 4-20 mA), entradas/saídas analógicas e digitais, sensores diversos e periféricos adicionais.
-    *   **Até 2 Slots mPCIe:** Permite a integração de modems celulares (LTE, LTE-M, NB-IoT, GSM, LoRaWAN), armazenamento extra, aceleradores específicos ou módulos de processamento dedicados.
+    *   **Até 2 Slots MikroBUS:** Compatível com mais de 700 "Click Boards" para integração de interfaces industriais RS485/RS232, 4-20 mA, CAN, entradas/saídas analógicas e digitais, sensores diversos e periféricos adicionais.
+    *   **Até 2 Slots mPCIe:** Permite a integração de modems celulares LTE, LTE-M, NB-IoT, GSM, LoRaWAN, armazenamento extra, aceleradores específicos ou módulos de processamento dedicados.
 *   **Robustez Industrial:** Gabinete de alumínio com proteção IP65 e dissipação térmica passiva, adequado para ambientes severos.
-*   **Alimentação Flexível:** Opera com 12 VDC (fonte vendida separadamente) e oferece opções "Smart Power" para compatibilidade com 110/220 VAC, Power over Ethernet (PoE - com módulo externo), energia solar e baterias.
-*   **Software Aberto e Flexível:** Executa Linux, suportando serviços, contêineres (Docker/Podman) e diversas stacks de IIoT, incluindo Python, Node-RED, Go, C/C++, MQTT, HTTPS/REST, Modbus e OPC UA.
+*   **Alimentação Flexível:** Opera com 12 VDC (fonte vendida separadamente) e oferece opções "Smart Power" para compatibilidade com 110/220 VAC, Power over Ethernet PoE - com módulo externo, energia solar e baterias.
+*   **Software Aberto e Flexível:** Executa Linux, suportando serviços, contêineres Docker/Podman e diversas stacks de IIoT, incluindo Python, Node-RED, Go, C/C++, MQTT, HTTPS/REST, Modbus e OPC UA.
 
 ## Especificações Técnicas Detalhadas
 
