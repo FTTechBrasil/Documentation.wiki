@@ -1,7 +1,6 @@
   * [Home](./Home)
   * [Industrial IoT Gateway](./Industrial-IoT-Gateway)
     * [First Use](./Industrial-IoT-Gateway%3A-First-Use)
-    * [Flashing The Raspberry OS](./Industrial-IoT-Gateway%3A-Flashing-The-Raspberry-OS)
     * [Communication](./Industrial-IoT-Gateway%3A-Communication)
       * [DigiMesh (XBee)](./Industrial-IoT-Gateway%3A-Communication%3A-DigiMesh-(XBee))
       * [LoRaWAN](./Industrial-IoT-Gateway%3A-Communication%3A-LoRaWAN)
