@@ -38,7 +38,7 @@ Assista ao vídeo para ver o FT Edge Compute em ação e entender suas principai
 
 ### Expansões e Conectividade Avançada
 *   **Slots MikroBUS:** Até 2 slots por unidade.
-    *   **Interfaces Industriais:** RS485/RS232 (com suporte a Modbus RTU), 4-20 mA e CAN.
+    *   **Interfaces Industriais:** RS485/RS232 (com suporte a Modbus RTU), 4-20 mA, CAN e outros.
     *   **I/O:** Entradas/saídas analógicas e digitais, condicionamento de sinal, sensores diversos.
     *   **Outros:** Ethernet adicional, periféricos especializados.
 *   **Slots mPCIe:** Até 2 slots por unidade.
